@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(dir:*)",
+      "Bash(cmd /c \"dir D:\\\\dataprep\\\\backend /b\")",
+      "Bash(cmd /c \"dir D:\\\\dataprep\\\\backend\")"
+    ]
+  }
+}
